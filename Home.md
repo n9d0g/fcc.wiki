@@ -26,6 +26,9 @@ Since this repo is a monorepo, this will run both the FCC site dev server on `lo
 
 If you run into any issues with getting your local dev server started, please contact the repository owner [Nathan Lardizabal](https://njil.dev).
 
+## Branching Model
+This repository uses the `main` branch as the production branch, and there are branch protections set in place so that you cannot push commits  directly to the `main` branch.
+
 # Roadmap / Tasks
 To view the upcoming tasks for the corresponding projects, please navigate to the FCC project page [here](https://github.com/users/n9d0g/projects/1). If you don't have access to this project, please contact the repository owner [Nathan Lardizabal](https://njil.dev).
 
