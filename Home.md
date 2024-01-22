@@ -26,6 +26,9 @@ Since this repo is a monorepo, this will run both the FCC site dev server on `lo
 
 If you run into any issues with getting your local dev server started, please contact the repository owner [Nathan Lardizabal](https://njil.dev).
 
+# Roadmap / Tasks
+To view the upcoming tasks for the corresponding projects, please navigate to the FCC project page here.
+
 # fcccanada.ca
 To view all information regarding this project, please [navigate to the fcccanada page](https://github.com/n9d0g/fcc/wiki/fcccanada.ca) on the sidebar 😌
 
