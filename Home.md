@@ -27,7 +27,7 @@ Since this repo is a monorepo, this will run both the FCC site dev server on `lo
 If you run into any issues with getting your local dev server started, please contact the repository owner [Nathan Lardizabal](https://njil.dev).
 
 # fcccanada.ca
-To view all information regarding this project, please navigate to the fcccanada page on the sidebar 😌
+To view all information regarding this project, please [navigate to the fcccanada page](https://github.com/n9d0g/fcc/wiki/fcccanada.ca) on the sidebar 😌
 
 # cms.fcccanada.ca
-To view all information regarding this project, please navigate to the CMS page on the sidebar 😌
+To view all information regarding this project, please [navigate to the CMS page](https://github.com/n9d0g/fcc/wiki/cms.fcccanada.ca) on the sidebar 😌
