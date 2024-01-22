@@ -61,9 +61,9 @@ After you have done this and have ensured that your branch is now in the reposit
 2. Set `dev` as the base branch
 3. Add [n9d0g (Nathan Lardizabal)](https://github.com/n9d0g) as the Reviewer.
 
-Once these changes have been approved by [n9d0g (Nathan Lardizabal)](https://github.com/n9d0g), they will be ready to view at [dev.fcccnada.ca](https://dev.fcccnada.ca]!
+Once these changes have been approved by [n9d0g (Nathan Lardizabal)](https://github.com/n9d0g), they will be ready to view at [dev.fcccnada.ca](https://dev.fcccnada.ca)!
 
-It will go through further testing before the `dev` changes will be testing further before being merged to `main`.
+It will go through further testing before the `dev` changes will be merged to `main`.
 
 
 # Roadmap / Tasks
