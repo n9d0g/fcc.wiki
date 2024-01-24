@@ -15,5 +15,5 @@ To get this project running, please refer the the [Getting Started Guide](https:
 If you would like to contribute to this project, please familiarize yourself with the above technology and contact the repository owner [Nathan Lardizabal (n9d0g)](https://njil.dev).
 
 # CMS (Content Management System)
-This project pulls in data from the FCC CMS project, which the documentation can be found here [here](https://github.com/n9d0g/fcc/wiki/cms.fcccanada.ca). Fetching data from this CMS is protected by CORS, so it must be coming from an origin that has been granted access. If you believe a certain URL should have access, please contact the repository owner [Nathan Lardizabal (n9d0g)](https://njil.dev).
+This project pulls in data from the FCC CMS project, which the documentation can be found [here](https://github.com/n9d0g/fcc/wiki/cms.fcccanada.ca). Fetching data from this CMS is protected by CORS, so it must be coming from an origin that has been granted access. If you believe a certain URL should have access, please contact the repository owner [Nathan Lardizabal (n9d0g)](https://njil.dev).
 
